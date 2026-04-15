@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import networkx; print\\(networkx.__version__\\)\")",
+      "Bash(python -c \"import networkx as nx; print\\(dir\\(nx\\)\\)\")",
+      "Bash(python -c \"import networkx as nx; help\\(nx.is_d_separator\\)\")",
+      "Bash(python examples/smoking_cancer.py)",
+      "Bash(python -c \"import sys; print\\(sys.stdout.encoding\\)\")",
+      "Bash(pip install:*)",
+      "Bash(python -c \"import dash; import dash_cytoscape; print\\(''dash'', dash.__version__, ''| cytoscape'', dash_cytoscape.__version__\\)\")",
+      "Bash(python -c ':*)",
+      "Bash(python -c \"import os; print\\('\\\\n'.join\\(os.listdir\\(r'C:\\\\Users\\\\DARTHVADER\\\\Desktop\\\\Causality Project'\\)\\)\\)\")"
+    ]
+  }
+}
